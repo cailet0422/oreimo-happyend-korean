@@ -1,0 +1,38 @@
+# Whitelist: only tools, translations, original assets, patcher sources and docs are published.
+# Game data (ISO, extracted files, builds, captures) stays local.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/README.ko.md
+!/LICENSE
+!/docs/
+!/tools/
+!/tables/
+!/translation/
+!/assets/
+!/patcher/
+
+# original-text dumps (game content)
+/translation/source/
+/translation/csv_source/
+/translation/env_source/
+
+# build outputs / binaries
+__pycache__/
+*.pyc
+*.exe
+*.patch
+*.iso
+*.apk
+*.class
+*.dkey
+
+# Android build + signing secrets
+/patcher/android/*.keystore
+/patcher/android/keystore.properties
+/patcher/android/local.properties
+/patcher/android/.gradle/
+/patcher/android/build/
+/patcher/android/app/build/
+/patcher/android/test/classes/
